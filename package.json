@@ -1,0 +1,54 @@
+{
+  "name": "brutal-propaganda",
+  "version": "1.0.0",
+  "description": "Fully automated daily WordPress + NFT apocalypse flywheel for digitalprophets.blog",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node src/test.js",
+    "scrape": "node src/scraper.js",
+    "generate": "node src/generator.js",
+    "publish": "node src/publisher.js",
+    "mint": "node src/minter.js"
+  },
+  "keywords": [
+    "wordpress",
+    "nft",
+    "automation",
+    "web3",
+    "ai",
+    "prophecy"
+  ],
+  "author": "Digital Prophets",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^21.11.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "playwright": "^1.44.0",
+    "playwright-extra": "^4.3.6",
+    "playwright-extra-plugin-stealth": "^2.0.3",
+    "openai": "^4.67.3",
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.7",
+    "form-data": "^4.0.1",
+    "node-cron": "^3.0.3",
+    "ethers": "^6.13.4",
+    "thirdweb": "^5.70.0",
+    "discord.js": "^14.16.3",
+    "cheerio": "^1.0.0",
+    "user-agents": "^1.1.379",
+    "sharp": "^0.33.5",
+    "date-fns": "^4.1.0",
+    "pino": "^9.5.0",
+    "pino-pretty": "^13.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.15.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

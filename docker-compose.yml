@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  brutal-propaganda:
+    build: .
+    container_name: brutal-propaganda
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      - NODE_ENV=production
+      - TZ=UTC
+    volumes:
+      - ./logs:/app/logs
+      - ./generated-images:/app/generated-images
+      - ./temp:/app/temp
+    networks:
+      - brutal-net
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+networks:
+  brutal-net:
+    driver: bridge

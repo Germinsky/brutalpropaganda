@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "src/index.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/brutalpropaganda",
+      "dest": "src/index.js"
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/brutalpropaganda",
+      "schedule": "0 6 * * *"
+    }
+  ],
+  "env": {
+    "NODE_ENV": "production"
+  }
+}
